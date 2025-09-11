@@ -4,3 +4,9 @@ const addNumbers=() =>
     console.log(number);
     localStorage.setItem('number',number);
 }
+
+
+const getNumberFromls=() =>{
+    const number= localStorage.getItem('number');
+    console.log('from local storage',number);
+}

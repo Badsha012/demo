@@ -15,3 +15,10 @@ const getNumberFromls=() =>{
     console.log('from local storage',number);
 }
 
+const  readobject=() =>
+{
+    const customerJSON = localStorage.getItem('customer');
+
+    const customer= JSON.parse(customerJSON);
+    console.log( customer.name);
+}
